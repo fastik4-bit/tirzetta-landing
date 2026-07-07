@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tirzetta-event-gallery
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: STORAGE_DIR
+        value: /opt/render/project/src/storage
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: OFFICIAL_URL
+        sync: false
+      - key: EVENT_TITLE
+        value: Кадр будущего
+      - key: EVENT_DATE
+        value: 12 июля 2026
+    disk:
+      name: photos
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1

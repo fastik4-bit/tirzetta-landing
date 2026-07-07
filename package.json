@@ -1,0 +1,21 @@
+{
+  "name": "tirzetta-event-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лендинг фотогалереи мероприятия Тирзетта с загрузкой фотографий через админ-панель",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.1",
+    "sharp": "^0.34.2"
+  }
+}

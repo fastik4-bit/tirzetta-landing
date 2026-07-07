@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b1729">
+  <meta name="description" content="Фотографии мероприятия Тирзетта. Ваша новая глава начинается здесь.">
+  <title>Кадр будущего — Тирзетта</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav shell">
+      <img class="brand-logo" src="assets/tirzetta-logo.png" alt="Тирзетта">
+      <a class="nav-link" href="#gallery">Фотографии</a>
+    </nav>
+
+    <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+    <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+
+    <div class="hero-content shell">
+      <p class="eyebrow" id="event-date">12 июля 2026</p>
+      <h1>Ваша новая глава<br>начинается здесь</h1>
+      <p class="hero-copy">Вы уже сформулировали свою цель. Сохраните этот день как точку, с которой начался путь к изменениям.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="#gallery">Смотреть фотографии</a>
+        <a class="button button-ghost" id="official-link-top" href="#" target="_blank" rel="noopener">Узнать больше</a>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#gallery" aria-label="Перейти к фотографиям"><span></span></a>
+  </header>
+
+  <main>
+    <section class="intro shell">
+      <p class="eyebrow dark">Кадр будущего</p>
+      <h2>Найдите свою фотографию</h2>
+      <p>Фотографии можно открыть в полном размере и сохранить на устройство. Новые кадры появятся здесь после обработки.</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="shell">
+        <div class="gallery-toolbar">
+          <div>
+            <p class="gallery-count" id="gallery-count">Загрузка фотографий…</p>
+          </div>
+          <button class="text-button" id="refresh-button" type="button">Обновить</button>
+        </div>
+        <div class="gallery" id="gallery-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">✦</div>
+          <h3>Фотографии скоро появятся</h3>
+          <p>Мы загружаем и обрабатываем кадры с мероприятия. Вернитесь на страницу немного позже.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-card shell">
+        <div>
+          <p class="eyebrow">Ваше послание себе</p>
+          <h2>Откройте конверт через год</h2>
+          <p>Вспомните цель, которую вы записали сегодня, и посмотрите, сколько уже изменилось. Большой путь начинается с одного решения.</p>
+        </div>
+        <a class="button button-light" id="official-link-bottom" href="#" target="_blank" rel="noopener">Подробнее о Тирзетте</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <img class="footer-logo" src="assets/tirzetta-logo.png" alt="Тирзетта">
+      <div class="footer-copy">
+        <p>Информация на странице носит информационный характер.</p>
+        <p class="legal-placeholder">Юридический дисклеймер и ссылки на документы необходимо заменить на согласованные клиентом.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox-close" type="button" aria-label="Закрыть">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Предыдущая фотография">‹</button>
+    <figure>
+      <img id="lightbox-image" alt="Фотография с мероприятия">
+      <figcaption>
+        <span id="lightbox-counter"></span>
+        <a class="download-link" id="download-link" download>Скачать фотографию</a>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Следующая фотография">›</button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

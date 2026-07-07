@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#591728">
+  <title>Загрузка фотографий — Тирзетта</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <header>
+      <img src="assets/tirzetta-logo.png" alt="Тирзетта">
+      <a href="/">Открыть лендинг</a>
+    </header>
+
+    <section class="card login-card" id="login-card">
+      <p class="eyebrow">Администрирование</p>
+      <h1>Фотографии мероприятия</h1>
+      <p>Введите пароль администратора, чтобы загружать и удалять фотографии.</p>
+      <form id="login-form">
+        <label for="password">Пароль</label>
+        <div class="row">
+          <input id="password" type="password" autocomplete="current-password" required>
+          <button type="submit">Войти</button>
+        </div>
+        <p class="status" id="login-status"></p>
+      </form>
+    </section>
+
+    <section id="admin-panel" hidden>
+      <section class="card upload-card">
+        <p class="eyebrow">Добавление файлов</p>
+        <h2>Загрузить фотографии</h2>
+        <p>Можно выбрать до 50 изображений за один раз. Файлы автоматически поворачиваются, сжимаются и получают лёгкие WEBP-превью.</p>
+        <form id="upload-form">
+          <label class="dropzone" id="dropzone" for="photo-input">
+            <strong>Выберите фотографии</strong>
+            <span>или перетащите их в эту область</span>
+            <input id="photo-input" name="photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple hidden>
+          </label>
+          <div class="upload-footer">
+            <span id="selection-status">Файлы не выбраны</span>
+            <button type="submit" id="upload-button">Загрузить</button>
+          </div>
+          <div class="progress"><span id="progress-bar"></span></div>
+          <p class="status" id="upload-status"></p>
+        </form>
+      </section>
+
+      <section class="card library-card">
+        <div class="library-heading">
+          <div>
+            <p class="eyebrow">Галерея</p>
+            <h2>Загруженные фотографии</h2>
+          </div>
+          <button class="secondary" id="reload-button" type="button">Обновить</button>
+        </div>
+        <div class="admin-grid" id="admin-grid"></div>
+        <p class="status" id="library-status"></p>
+      </section>
+    </section>
+  </main>
+  <script src="admin.js" defer></script>
+</body>
+</html>
